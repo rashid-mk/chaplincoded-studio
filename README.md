@@ -158,17 +158,21 @@ Keep the account public. No app can publish to a personal account through the AP
 
 ### Step 2: Create the Meta app and token
 
-1. Go to [developers.facebook.com/apps](https://developers.facebook.com/apps) and create a **Business**-type app with the Instagram use case.
-2. Open **Instagram → API setup with Instagram Login**.
-3. Add the `@chaplincoded` Instagram account and generate an access token in the dashboard. Dashboard tokens are long-lived and last about **60 days**.
-4. Make sure the token has `instagram_business_basic` and `instagram_business_content_publish`.
-5. Get your Instagram user ID by calling `/me`. Replace the placeholder with your token:
+1. Go to [developers.facebook.com/apps](https://developers.facebook.com/apps) and log in with a Facebook account. If this is your first time, click **Get started** and register as a Meta developer first.
+2. Click **Create app**. Choose the **Other** use case, then app type **Business**. Give the app a name and your email.
+3. In the app dashboard, left menu, find the **Instagram** product and click **Set up**. The **API setup with Instagram login** tab is added.
+4. Open **Instagram → API setup with Instagram login**. Click **Add account**, add `@chaplincoded` (it must be public), and log in to it.
+5. Click **Generate token** and copy the token. Dashboard tokens are long-lived and last about **60 days**.
+6. Make sure the token has `instagram_business_basic` and `instagram_business_content_publish`. Add them in the same tab if they are missing.
+7. Get your Instagram user ID by calling `/me`. Replace the placeholder with your token:
 
 ```bash
 curl "https://graph.instagram.com/v27.0/me?fields=user_id,username&access_token=YOUR_TOKEN"
 ```
 
 The `user_id` in the response is `IG_USER_ID`. Keep the token private.
+
+If your app shows **API setup with Unified login** instead of Instagram login, it uses the host `graph.facebook.com`. In that case set `IG_API_HOST=https://graph.facebook.com` and `IG_API_VERSION=v27.0` in the workflow, and get `IG_USER_ID` from `/me/assigned_instagram_accounts`. `scripts/publish.py` accepts that host through the environment.
 
 ### Step 3: Create the GitHub repo and add secrets
 
