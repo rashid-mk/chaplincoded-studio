@@ -1,0 +1,94 @@
+name: Deploy Chaplincoded Studio
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  schedule:
+    # 00:05 IST every day, so the next generated day is live before the 07:00 post.
+    - cron: '35 18 * * *'
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: instagram-pipeline
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install Pillow
+        run: python3 -m pip install --quiet pillow
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+
+      - name: Install web dependencies
+        run: npm ci
+
+      - name: Add today's six posts if the 7-day campaign has ended
+        run: |
+          python3 - <<'PY'
+          import json, os, subprocess
+          from datetime import datetime
+          from zoneinfo import ZoneInfo
+
+          today = datetime.now(ZoneInfo("Asia/Kolkata")).date().isoformat()
+          feed = json.load(open("public/data/feed.json", encoding="utf-8"))
+          feed_dates = {d["date"] for d in feed.get("days", [])}
+          live = json.load(open("public/data/live.json", encoding="utf-8")).get("days", {}) if os.path.exists("public/data/live.json") else {}
+          if today in feed_dates or today in live:
+              print(f"{today} is already queued; nothing to generate.")
+          else:
+              print(f"Generating live posts for {today} ...")
+              subprocess.run(["python3", "scripts/generate_day.py", "--date", today], check=True)
+          PY
+
+      - name: Build site
+        run: npm run build
+
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
+
+      - name: Commit generated queue and images
+        if: success()
+        run: |
+          git config user.name "chaplincoded-bot"
+          git config user.email "chaplincoded-bot@users.noreply.github.com"
+          for p in public/posts public/data/live.json public/data/feed.json content/state.json content/live out/live; do
+            if [ -e "$p" ]; then git add "$p"; fi
+          done
+          if git diff --cached --quiet; then
+            echo "No queue changes to commit."
+          else
+            git commit -m "chore: add daily drop to the queue"
+            git pull --rebase --autostash origin "${GITHUB_REF_NAME}"
+            git push origin "HEAD:${GITHUB_REF_NAME}"
+          fi

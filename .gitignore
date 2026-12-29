@@ -1,0 +1,12 @@
+node_modules/
+.venv/
+dist/
+freebuff-sites-build/
+__pycache__/
+*.pyc
+*.log
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db

@@ -1,0 +1,83 @@
+name: Publish due Instagram posts
+
+on:
+  schedule:
+    # Every 15 minutes. A post goes out on the first run after its scheduled time.
+    - cron: '*/15 * * * *'
+  workflow_dispatch:
+    inputs:
+      post_id:
+        description: 'Optional: publish one post id now, for example d1s1 or 2027-01-03-s1'
+        required: false
+        type: string
+      dry_run:
+        description: 'Dry run only: show what would be published'
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+concurrency:
+  group: instagram-pipeline
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Publish
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          PUBLIC_BASE_URL: ${{ secrets.PUBLIC_BASE_URL }}
+          AI_LABEL: 'false'
+          POST_ID: ${{ inputs.post_id }}
+          DRY_RUN: ${{ inputs.dry_run == true }}
+        run: |
+          if [ -z "$IG_ACCESS_TOKEN" ] || [ -z "$IG_USER_ID" ] || [ -z "$PUBLIC_BASE_URL" ]; then
+            echo "Instagram secrets are not set yet. Running a dry run so the queue is still checked."
+            if [ -n "$POST_ID" ]; then
+              python3 scripts/publish.py --post-id "$POST_ID"
+            else
+              python3 scripts/publish.py --due
+            fi
+            exit 0
+          fi
+
+          if [ -n "$POST_ID" ]; then
+            if [ "$DRY_RUN" = "true" ]; then
+              python3 scripts/publish.py --post-id "$POST_ID"
+            else
+              python3 scripts/publish.py --post-id "$POST_ID" --live
+            fi
+          else
+            python3 scripts/publish.py --due --live
+          fi
+
+      - name: Save published state
+        if: always()
+        run: |
+          if [ ! -f state/published.json ]; then
+            echo "No published state to save."
+            exit 0
+          fi
+          git config user.name "chaplincoded-bot"
+          git config user.email "chaplincoded-bot@users.noreply.github.com"
+          git add state/published.json
+          if git diff --cached --quiet; then
+            echo "No state changes to save."
+          else
+            git commit -m "chore: record published posts"
+            git pull --rebase --autostash origin "${GITHUB_REF_NAME}"
+            git push origin "HEAD:${GITHUB_REF_NAME}"
+          fi

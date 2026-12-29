@@ -1,0 +1,737 @@
+{
+  "brand": {
+    "name": "Chaplincoded",
+    "handle": "@chaplincoded"
+  },
+  "timezone": "Asia/Kolkata",
+  "accounts": {
+    "main": {
+      "handle": "@chaplincoded",
+      "timezone": "Asia/Kolkata",
+      "times": [
+        "07:00",
+        "10:00",
+        "12:30",
+        "16:00",
+        "19:00",
+        "21:30"
+      ]
+    }
+  },
+  "posts": [
+    {
+      "id": "d1s1",
+      "format": "image",
+      "media": [
+        "../posts/d1s1.jpg"
+      ],
+      "caption": "Let us strive for the impossible. 🌠\n\nCharlie Chaplin said these words in a 1942 speech, later quoted in My Autobiography (1964). He aimed high in a world that told him to stay small. Start with one bold thing today.\n\nWhat impossible thing are you working toward?\n\n#charliechaplin #motivation #selfgrowth #thetramp #chaplincoded",
+      "alt": [
+        "Black-and-white film still of Charlie Chaplin as the Tramp in \"Shoulder Arms\" (1918), in a soldier's uniform and helmet, with a rifle over his shoulder, standing in front of sandbags and looking at the camera. Overlaid text reads: \"Let us strive for the impossible.\""
+      ],
+      "targets": [
+        {
+          "account": "main",
+          "at": "2026-12-27T07:00"
+        }
+      ]
+    },
+    {
+      "id": "d1s2",
+      "format": "image",
+      "media": [
+        "../posts/d1s2.jpg"
+      ],
+      "caption": "That's all any of us are: amateurs. We don't live long enough to be anything else. 🌌\n\nChaplin's Calvero says this in Limelight (1952). Nobody gets enough time to master being human. We are all learning as we go.\n\nWhat are you still learning?\n\n#charliechaplin #limelight #selfimprovement #lifelessons #chaplincoded",
+      "alt": [
+        "Black-and-white film still of Charlie Chaplin as the Tramp in \"The Circus\" (1928), in a dark jacket and bowler hat, sitting alone on a crate and tying his shoe. Overlaid text reads: \"That's all any of us are: amateurs. We don't live long enough to be anything else.\""
+      ],
+      "targets": [
+        {
+          "account": "main",
+          "at": "2026-12-27T10:00"
+        }
+      ]
+    },
+    {
+      "id": "d1s3",
+      "format": "image",
+      "media": [
+        "../posts/d1s3.jpg"
+      ],
+      "caption": "We think too much and feel too little. 🤍\n\nCharlie Chaplin said this in The Great Dictator (1940), and it still lands in a world of endless opinions. More thinking can be useful. More feeling can be medicine.\n\nWhen did you last follow a feeling instead of a thought?\n\n#charliechaplin #thegreatdictator #selfhelp #mentalhealth #chaplincoded",
+      "alt": [
+        "Black-and-white film still of Charlie Chaplin as the Tramp in \"The Circus\" (1928), in a bowler hat and jacket, standing beside Merna Kennedy inside a circus tent. Overlaid text reads: \"We think too much and feel too little.\""
+      ],
+      "targets": [
+        {
+          "account": "main",
+          "at": "2026-12-27T12:30"
+        }
+      ]
+    },
+    {
+      "id": "d1s4",
+      "format": "image",
+      "media": [
+        "../posts/d1s4.jpg"
+      ],
+      "caption": "To help a friend in need is easy, but to give him your time is not always opportune. 🐕\n\nChaplin wrote this in My Autobiography (1964). The Tramp knew that money or advice can be quick. Real company costs something.\n\nWho is the friend you would drop everything for?\n\n#charliechaplin #thetramp #friendship #selfhelp #chaplincoded",
+      "alt": [
+        "Black-and-white film still of Charlie Chaplin as the Tramp in \"The Kid\" (1921), in a bowler hat, walking down a street with Jackie Coogan as the Kid. Overlaid text reads: \"To help a friend in need is easy, but to give him your time is not always opportune.\""
+      ],
+      "targets": [
+        {
+          "account": "main",
+          "at": "2026-12-27T16:00"
+        }
+      ]
+    },
+    {
+      "id": "d1s5",
+      "format": "image",
+      "media": [
+        "../posts/d1s5.jpg"
+      ],
+      "caption": "Machinery that gives abundance has left us in want. ⚙️\n\nFrom Charlie Chaplin's final speech in The Great Dictator (1940). He saw the modern world making more things while leaving people more tired. A bigger life is not always a bigger pile.\n\nWhat do you own that actually makes your life better?\n\n#charliechaplin #thegreatdictator #simpleliving #betterlife #chaplincoded",
+      "alt": [
+        "Black-and-white film still of Charlie Chaplin as the Tramp in \"The Immigrant\" (1917), in a bowler hat, standing in a crowd of immigrants on a ship's deck. Overlaid text reads: \"Machinery that gives abundance has left us in want.\""
+      ],
+      "targets": [
+        {
+          "account": "main",
+          "at": "2026-12-27T19:00"
+        }
+      ]
+    },
+    {
+      "id": "d1s6",
+      "format": "image",
+      "media": [
+        "../posts/d1s6.jpg"
+      ],
+      "caption": "Life is a tragedy when seen in close-up, but a comedy in long-shot. 🎞️\n\nCharlie Chaplin's line, quoted in The Guardian after his death in 1977. Today's problem looks huge up close. Step back, and it becomes one scene in a long film.\n\nWhat problem looks smaller when you step back?\n\n#charliechaplin #perspective #selfhelp #nightthoughts #chaplincoded",
+      "alt": [
+        "Black-and-white film still of Charlie Chaplin as the Tramp in \"The Circus\" (1928), alone on a high wire in a circus tent, holding a balancing pole and looking down. Overlaid text reads: \"Life is a tragedy when seen in close-up, but a comedy in long-shot.\""
+      ],
+      "targets": [
+        {
+          "account": "main",
+          "at": "2026-12-27T21:30"
+        }
+      ]
+    },
+    {
+      "id": "d2s1",
+      "format": "image",
+      "media": [
+        "../posts/d2s1.jpg"
+      ],
+      "caption": "You'll never find rainbows if you're looking down. 🌈\n\nChaplin wrote this line for \"Swing Little Girl\", the song at the start of The Circus in its 1969 re-release. Look up today. That is where the day starts.\n\nWhat is one small thing that made you look up this week?\n\n#charliechaplin #motivation #morningmotivation #hopeful #chaplincoded",
+      "alt": [
+        "Black-and-white film still of Charlie Chaplin as the Tramp in \"The Kid\" (1921), in a bowler hat, peeking past a wall with Jackie Coogan as the Kid and a police officer behind them. Overlaid text reads: \"You'll never find rainbows if you're looking down.\""
+      ],
+      "targets": [
+        {
+          "account": "main",
+          "at": "2026-12-28T07:00"
+        }
+      ]
+    },
+    {
+      "id": "d2s2",
+      "format": "image",
+      "media": [
+        "../posts/d2s2.jpg"
+      ],
+      "caption": "You do not need a new life. You need a new routine. 📋\n\nA new Tramp line from Chaplincoded, written in Charlie's spirit. Change is rarely a big announcement. It is a small thing you repeat, even when nobody claps.\n\nWhat one habit would change your day the most?\n\n#selfimprovement #habits #routine #selfgrowth #chaplincoded",
+      "alt": [
+        "Black-and-white film still of Charlie Chaplin as the Tramp in \"The Gold Rush\" (1924), sitting on a crate inside a miner's cabin. Overlaid text reads: \"You do not need a new life. You need a new routine.\""
+      ],
+      "targets": [
+        {
+          "account": "main",
+          "at": "2026-12-28T10:00"
+        }
+      ]
+    },
+    {
+      "id": "d2s3",
+      "format": "image",
+      "media": [
+        "../posts/d2s3.jpg"
+      ],
+      "caption": "Nothing is permanent in this wicked world, not even our troubles. 🌙\n\nChaplin wrote this line for Monsieur Verdoux (1947). On a hard day, it helps to remember that even this feeling is passing through.\n\nWhat helps you get through a heavy day?\n\n#charliechaplin #monsieurverdoux #selfhelp #mentalhealth #chaplincoded",
+      "alt": [
+        "Black-and-white film still of Charlie Chaplin as the Tramp in \"The Kid\" (1921), sitting on a doorstep with Jackie Coogan as the Kid, deadpan face turned sideways. Overlaid text reads: \"Nothing is permanent in this wicked world, not even our troubles.\""
+      ],
+      "targets": [
+        {
+          "account": "main",
+          "at": "2026-12-28T12:30"
+        }
+      ]
+    },
+    {
+      "id": "d2s4",
+      "format": "image",
+      "media": [
+        "../posts/d2s4.jpg"
+      ],
+      "caption": "You should not have to audition for a place in someone's life. 🎭\n\nA new Tramp line from Chaplincoded, written in Charlie's spirit. If you have to perform to be kept, that is not belonging. That is a job.\n\nWhere in your life are you still auditioning?\n\n#selfhelp #boundaries #relationships #selfworth #chaplincoded",
+      "alt": [
+        "Black-and-white film still of Charlie Chaplin as the Tramp in \"The Circus\" (1928), in a light jacket, holding a towel to his face beside Merna Kennedy outside a circus tent. Overlaid text reads: \"You should not have to audition for a place in someone's life.\""
+      ],
+      "targets": [
+        {
+          "account": "main",
+          "at": "2026-12-28T16:00"
+        }
+      ]
+    },
+    {
+      "id": "d2s5",
+      "format": "image",
+      "media": [
+        "../posts/d2s5.jpg"
+      ],
+      "caption": "Make the money. Do not let the money make you. 💰\n\nA new Tramp line from Chaplincoded, written in Charlie's spirit. Money is a useful tool and a bad identity. Earn it. Save some. Do not let it decide who you are.\n\nWhat money habit would make you feel calmer?\n\n#moneymindset #selfimprovement #betterlife #selfhelp #chaplincoded",
+      "alt": [
+        "Black-and-white film still of Charlie Chaplin as the Tramp in \"The Kid\" (1921), peeking around a street corner with Jackie Coogan as the Kid and a police officer behind them. Overlaid text reads: \"Make the money. Do not let the money make you.\""
+      ],
+      "targets": [
+        {
+          "account": "main",
+          "at": "2026-12-28T19:00"
+        }
+      ]
+    },
+    {
+      "id": "d2s6",
+      "format": "image",
+      "media": [
+        "../posts/d2s6.jpg"
+      ],
+      "caption": "Put the phone down. Your dreams do not need a backlight. 📵\n\nA new Tramp line from Chaplincoded, written in Charlie's spirit. One more scroll will not help you rest. Tomorrow's energy is built tonight.\n\nWhat time will you put your phone away tonight?\n\n#selfhelp #sleep #digitaldetox #nightroutine #chaplincoded",
+      "alt": [
+        "Black-and-white film still of Charlie Chaplin as the Tramp in \"The Circus\" (1928), alone on a high wire in a circus tent, holding a balancing pole and looking down. Overlaid text reads: \"Put the phone down. Your dreams do not need a backlight.\""
+      ],
+      "targets": [
+        {
+          "account": "main",
+          "at": "2026-12-28T21:30"
+        }
+      ]
+    },
+    {
+      "id": "d3s1",
+      "format": "image",
+      "media": [
+        "../posts/d3s1.jpg"
+      ],
+      "caption": "You do not need motivation. You need to start. ⏰\n\nA new Tramp line from Chaplincoded, written in Charlie's spirit. Motivation often arrives after the first five minutes, not before them. Start ugly, then improve.\n\nWhat is one thing you can start in the next five minutes?\n\n#motivation #selfimprovement #discipline #selfgrowth #chaplincoded",
+      "alt": [
+        "Black-and-white film still of Charlie Chaplin as the Tramp in \"Shoulder Arms\" (1918), in a soldier's uniform and helmet, with a rifle over his shoulder, standing in front of sandbags and looking at the camera. Overlaid text reads: \"You do not need motivation. You need to start.\""
+      ],
+      "targets": [
+        {
+          "account": "main",
+          "at": "2026-12-29T07:00"
+        }
+      ]
+    },
+    {
+      "id": "d3s2",
+      "format": "image",
+      "media": [
+        "../posts/d3s2.jpg"
+      ],
+      "caption": "I am what I am: an individual, unique and different. 🪄\n\nCharlie Chaplin wrote this in My Autobiography (1964). He spent years being told he was too odd, too political and too much. He stayed himself.\n\nWhat part of you do you refuse to hide?\n\n#charliechaplin #selfworth #selfimprovement #myautobiography #chaplincoded",
+      "alt": [
+        "Black-and-white film still of Charlie Chaplin as the Tramp in \"The Circus\" (1928), in a dark jacket and bowler hat, sitting alone on a crate and tying his shoe. Overlaid text reads: \"I am what I am: an individual, unique and different.\""
+      ],
+      "targets": [
+        {
+          "account": "main",
+          "at": "2026-12-29T10:00"
+        }
+      ]
+    },
+    {
+      "id": "d3s3",
+      "format": "image",
+      "media": [
+        "../posts/d3s3.jpg"
+      ],
+      "caption": "Your peace is not up for negotiation. 🕊️\n\nA new Tramp line from Chaplincoded, written in Charlie's spirit. Some people call it rude. Your nervous system calls it survival. You can say no without a long speech.\n\nWhat do you need to protect your peace this week?\n\n#selfhelp #boundaries #peace #mentalhealth #chaplincoded",
+      "alt": [
+        "Black-and-white film still of Charlie Chaplin as the Tramp in \"The Circus\" (1928), in a bowler hat and jacket, standing beside Merna Kennedy inside a circus tent. Overlaid text reads: \"Your peace is not up for negotiation.\""
+      ],
+      "targets": [
+        {
+          "account": "main",
+          "at": "2026-12-29T12:30"
+        }
+      ]
+    },
+    {
+      "id": "d3s4",
+      "format": "image",
+      "media": [
+        "../posts/d3s4.jpg"
+      ],
+      "caption": "I am for people. I can't help it. 🤍\n\nCharlie Chaplin said this in The Observer in 1952. People can be difficult, noisy and unfair. He still chose to stand with them.\n\nWhat makes you keep faith in people?\n\n#charliechaplin #love #people #selfhelp #chaplincoded",
+      "alt": [
+        "Black-and-white film still of Charlie Chaplin as the Tramp in \"The Kid\" (1921), in a bowler hat, walking down a street with Jackie Coogan as the Kid. Overlaid text reads: \"I am for people. I can't help it.\""
+      ],
+      "targets": [
+        {
+          "account": "main",
+          "at": "2026-12-29T16:00"
+        }
+      ]
+    },
+    {
+      "id": "d3s5",
+      "format": "image",
+      "media": [
+        "../posts/d3s5.jpg"
+      ],
+      "caption": "We have developed speed, but we have shut ourselves in. 📵\n\nFrom The Great Dictator (1940). Chaplin saw that faster tools do not always make open hearts. We can reach anyone in a second and still sit alone.\n\nWho could you check in on today?\n\n#charliechaplin #thegreatdictator #selfhelp #slowliving #chaplincoded",
+      "alt": [
+        "Black-and-white film still of Charlie Chaplin as the Tramp in \"The Immigrant\" (1917), in a bowler hat, standing in a crowd of immigrants on a ship's deck. Overlaid text reads: \"We have developed speed, but we have shut ourselves in.\""
+      ],
+      "targets": [
+        {
+          "account": "main",
+          "at": "2026-12-29T19:00"
+        }
+      ]
+    },
+    {
+      "id": "d3s6",
+      "format": "image",
+      "media": [
+        "../posts/d3s6.jpg"
+      ],
+      "caption": "Despair is a narcotic. It lulls the mind into indifference. 🌘\n\nCharlie Chaplin wrote this for Monsieur Verdoux (1947). Giving up can feel calm for a moment, then it asks for nothing. Feeling something is harder, and more alive.\n\nWhat helps you stay awake to life?\n\n#charliechaplin #monsieurverdoux #selfhelp #nightthoughts #chaplincoded",
+      "alt": [
+        "Black-and-white film still of Charlie Chaplin as the Tramp in \"The Circus\" (1928), alone on a high wire in a circus tent, holding a balancing pole and looking down. Overlaid text reads: \"Despair is a narcotic. It lulls the mind into indifference.\""
+      ],
+      "targets": [
+        {
+          "account": "main",
+          "at": "2026-12-29T21:30"
+        }
+      ]
+    },
+    {
+      "id": "d4s1",
+      "format": "image",
+      "media": [
+        "../posts/d4s1.jpg"
+      ],
+      "caption": "Life is a desire, not a meaning. 🔥\n\nIn Limelight (1952), Chaplin answers a question about what life is for. You do not need a grand plan to want more from today. Wanting is enough to start.\n\nWhat are you looking forward to this week?\n\n#charliechaplin #limelight #motivation #lifequotes #chaplincoded",
+      "alt": [
+        "Black-and-white film still of Charlie Chaplin as the Tramp in \"The Kid\" (1921), in a bowler hat, peeking past a wall with Jackie Coogan as the Kid and a police officer behind them. Overlaid text reads: \"Life is a desire, not a meaning.\""
+      ],
+      "targets": [
+        {
+          "account": "main",
+          "at": "2026-12-30T07:00"
+        }
+      ]
+    },
+    {
+      "id": "d4s2",
+      "format": "image",
+      "media": [
+        "../posts/d4s2.jpg"
+      ],
+      "caption": "Small steps. Ugly steps. Steps you do not post about. 👟\n\nA new Tramp line from Chaplincoded, written in Charlie's spirit. The quiet work counts. The messy first draft counts. The ten minutes nobody saw count.\n\nWhat small step can you take today, even if it is ugly?\n\n#selfimprovement #smallsteps #discipline #selfgrowth #chaplincoded",
+      "alt": [
+        "Black-and-white film still of Charlie Chaplin as the Tramp in \"The Gold Rush\" (1924), sitting on a crate inside a miner's cabin. Overlaid text reads: \"Small steps. Ugly steps. Steps you do not post about.\""
+      ],
+      "targets": [
+        {
+          "account": "main",
+          "at": "2026-12-30T10:00"
+        }
+      ]
+    },
+    {
+      "id": "d4s3",
+      "format": "image",
+      "media": [
+        "../posts/d4s3.jpg"
+      ],
+      "caption": "Then live without hope. Live for the moment. There are still wonderful moments. ✨\n\nIn Limelight (1952), Chaplin's Calvero says this to a dancer who has lost hope. Hope can feel heavy. A single good moment is lighter.\n\nWhat was a wonderful moment in your week?\n\n#charliechaplin #limelight #selfhelp #hope #chaplincoded",
+      "alt": [
+        "Black-and-white film still of Charlie Chaplin as the Tramp in \"The Kid\" (1921), sitting on a doorstep with Jackie Coogan as the Kid, deadpan face turned sideways. Overlaid text reads: \"Then live without hope. Live for the moment. There are still wonderful moments.\""
+      ],
+      "targets": [
+        {
+          "account": "main",
+          "at": "2026-12-30T12:30"
+        }
+      ]
+    },
+    {
+      "id": "d4s4",
+      "format": "image",
+      "media": [
+        "../posts/d4s4.jpg"
+      ],
+      "caption": "Not every friend needs a front-row seat. 🎟️\n\nA new Tramp line from Chaplincoded, written in Charlie's spirit. Some people belong in your life. Some only belong in your memories. Both can be okay.\n\nWho has earned a front-row seat in your life?\n\n#selfhelp #friendship #boundaries #betterlife #chaplincoded",
+      "alt": [
+        "Black-and-white film still of Charlie Chaplin as the Tramp in \"The Circus\" (1928), in a light jacket, holding a towel to his face beside Merna Kennedy outside a circus tent. Overlaid text reads: \"Not every friend needs a front-row seat.\""
+      ],
+      "targets": [
+        {
+          "account": "main",
+          "at": "2026-12-30T16:00"
+        }
+      ]
+    },
+    {
+      "id": "d4s5",
+      "format": "image",
+      "media": [
+        "../posts/d4s5.jpg"
+      ],
+      "caption": "A side income is a quiet kind of confidence. 🪙\n\nA new Tramp line from Chaplincoded, written in Charlie's spirit. You do not need to get rich. You need a little room to say no, rest and choose.\n\nWhat small skill could earn you extra income this year?\n\n#moneymindset #sideincome #selfimprovement #betterlife #chaplincoded",
+      "alt": [
+        "Black-and-white film still of Charlie Chaplin as the Tramp in \"The Kid\" (1921), peeking around a street corner with Jackie Coogan as the Kid and a police officer behind them. Overlaid text reads: \"A side income is a quiet kind of confidence.\""
+      ],
+      "targets": [
+        {
+          "account": "main",
+          "at": "2026-12-30T19:00"
+        }
+      ]
+    },
+    {
+      "id": "d4s6",
+      "format": "image",
+      "media": [
+        "../posts/d4s6.jpg"
+      ],
+      "caption": "Write it down. Then put it down. 📓\n\nA new Tramp line from Chaplincoded, written in Charlie's spirit. A worry on paper is smaller than a worry in your head. Write the thought, then close the notebook.\n\nWhat thought needs to leave your head tonight?\n\n#selfhelp #journaling #overthinking #nightroutine #chaplincoded",
+      "alt": [
+        "Black-and-white film still of Charlie Chaplin as the Tramp in \"The Gold Rush\" (1925), sitting beside Mack Swain's character in a miner's cabin, with a rifle across his lap. Overlaid text reads: \"Write it down. Then put it down.\""
+      ],
+      "targets": [
+        {
+          "account": "main",
+          "at": "2026-12-30T21:30"
+        }
+      ]
+    },
+    {
+      "id": "d5s1",
+      "format": "image",
+      "media": [
+        "../posts/d5s1.jpg"
+      ],
+      "caption": "Get up. The day will not fix itself. ☀️\n\nA new Tramp line from Chaplincoded, written in Charlie's spirit. It is not a cheerful line. It is a useful one. Feet on the floor first. Feelings can follow.\n\nWhat is the first small thing you will do today?\n\n#motivation #discipline #morningmotivation #selfimprovement #chaplincoded",
+      "alt": [
+        "Black-and-white film still of Charlie Chaplin as the Tramp in \"Shoulder Arms\" (1918), in a soldier's uniform and helmet, with a rifle over his shoulder, standing in front of sandbags and looking at the camera. Overlaid text reads: \"Get up. The day will not fix itself.\""
+      ],
+      "targets": [
+        {
+          "account": "main",
+          "at": "2026-12-31T07:00"
+        }
+      ]
+    },
+    {
+      "id": "d5s2",
+      "format": "image",
+      "media": [
+        "../posts/d5s2.jpg"
+      ],
+      "caption": "My prodigious sin was, and still is, being a non-conformist. 🎬\n\nChaplin wrote this in My Autobiography (1964), looking back on a life spent refusing to think the way he was told. Being different is not a flaw to fix.\n\nWhen have you gone against the crowd?\n\n#charliechaplin #nonconformist #selfimprovement #myautobiography #chaplincoded",
+      "alt": [
+        "Black-and-white film still of Charlie Chaplin as the Tramp in \"The Circus\" (1928), in a dark jacket and bowler hat, sitting alone on a crate and tying his shoe. Overlaid text reads: \"My prodigious sin was, and still is, being a non-conformist.\""
+      ],
+      "targets": [
+        {
+          "account": "main",
+          "at": "2026-12-31T10:00"
+        }
+      ]
+    },
+    {
+      "id": "d5s3",
+      "format": "image",
+      "media": [
+        "../posts/d5s3.jpg"
+      ],
+      "caption": "Not every thought needs a meeting. 🧠\n\nA new Tramp line from Chaplincoded, written in Charlie's spirit. Overthinking loves a full agenda. Most thoughts are just passing noise, not instructions.\n\nWhich thought can you let pass today?\n\n#selfhelp #overthinking #mindset #mentalhealth #chaplincoded",
+      "alt": [
+        "Black-and-white film still of Charlie Chaplin as the Tramp in \"The Circus\" (1928), in a bowler hat and jacket, standing beside Merna Kennedy inside a circus tent. Overlaid text reads: \"Not every thought needs a meeting.\""
+      ],
+      "targets": [
+        {
+          "account": "main",
+          "at": "2026-12-31T12:30"
+        }
+      ]
+    },
+    {
+      "id": "d5s4",
+      "format": "image",
+      "media": [
+        "../posts/d5s4.jpg"
+      ],
+      "caption": "There's greatness in everyone. ✨\n\nChaplin's Calvero says this in Limelight (1952). Not the loud kind. The quiet kind: a nurse, a cleaner, a friend who stays.\n\nWho is quietly great in your life?\n\n#charliechaplin #limelight #gratitude #selfhelp #chaplincoded",
+      "alt": [
+        "Black-and-white film still of Charlie Chaplin as the Tramp in \"The Kid\" (1921), in a bowler hat, walking down a street with Jackie Coogan as the Kid. Overlaid text reads: \"There's greatness in everyone.\""
+      ],
+      "targets": [
+        {
+          "account": "main",
+          "at": "2026-12-31T16:00"
+        }
+      ]
+    },
+    {
+      "id": "d5s5",
+      "format": "image",
+      "media": [
+        "../posts/d5s5.jpg"
+      ],
+      "caption": "You are not machines! You are not cattle! You are men! 🛠️\n\nFrom the final speech in The Great Dictator (1940). Charlie Chaplin shouted this to workers being turned into tools. Your output is not your whole worth.\n\nWhat reminds you that you are a person, not a product?\n\n#charliechaplin #thegreatdictator #worklife #selfworth #chaplincoded",
+      "alt": [
+        "Black-and-white film still of Charlie Chaplin as the Tramp in \"The Immigrant\" (1917), in a bowler hat, standing in a crowd of immigrants on a ship's deck. Overlaid text reads: \"You are not machines! You are not cattle! You are men!\""
+      ],
+      "targets": [
+        {
+          "account": "main",
+          "at": "2026-12-31T19:00"
+        }
+      ]
+    },
+    {
+      "id": "d5s6",
+      "format": "image",
+      "media": [
+        "../posts/d5s6.jpg"
+      ],
+      "caption": "Life itself, isn't that enough? To be lived, suffered, enjoyed! 🌿\n\nCalvero says this in Limelight (1952) when asked what there is to fight for. Charlie Chaplin did not promise life would be easy. He promised it would be worth living.\n\nWhat is one thing you want to enjoy tomorrow?\n\n#charliechaplin #limelight #selfhelp #gratitude #chaplincoded",
+      "alt": [
+        "Black-and-white film still of Charlie Chaplin as the Tramp in \"The Circus\" (1928), alone on a high wire in a circus tent, holding a balancing pole and looking down. Overlaid text reads: \"Life itself, isn't that enough? To be lived, suffered, enjoyed!\""
+      ],
+      "targets": [
+        {
+          "account": "main",
+          "at": "2026-12-31T21:30"
+        }
+      ]
+    },
+    {
+      "id": "d6s1",
+      "format": "image",
+      "media": [
+        "../posts/d6s1.jpg"
+      ],
+      "caption": "Do it tired. Do it scared. Do it anyway. 🚶\n\nA new Tramp line from Chaplincoded, written in Charlie's spirit. Waiting to feel ready is a trap. The Tramp never felt ready either. He just walked on.\n\nWhat have you been putting off because you do not feel ready?\n\n#motivation #mindset #discipline #selfgrowth #chaplincoded",
+      "alt": [
+        "Black-and-white film still of Charlie Chaplin as the Tramp in \"The Kid\" (1921), in a bowler hat, peeking past a wall with Jackie Coogan as the Kid and a police officer behind them. Overlaid text reads: \"Do it tired. Do it scared. Do it anyway.\""
+      ],
+      "targets": [
+        {
+          "account": "main",
+          "at": "2027-01-01T07:00"
+        }
+      ]
+    },
+    {
+      "id": "d6s2",
+      "format": "image",
+      "media": [
+        "../posts/d6s2.jpg"
+      ],
+      "caption": "Discipline is self-respect with a schedule. 🗓️\n\nA new Tramp line from Chaplincoded, written in Charlie's spirit. Keeping a promise to yourself is a way of saying your goals matter. Start with one promise you can keep.\n\nWhich small promise to yourself will you keep this week?\n\n#discipline #selfrespect #selfimprovement #habits #chaplincoded",
+      "alt": [
+        "Black-and-white film still of Charlie Chaplin as the Tramp in \"The Gold Rush\" (1924), sitting on a crate inside a miner's cabin. Overlaid text reads: \"Discipline is self-respect with a schedule.\""
+      ],
+      "targets": [
+        {
+          "account": "main",
+          "at": "2027-01-01T10:00"
+        }
+      ]
+    },
+    {
+      "id": "d6s3",
+      "format": "image",
+      "media": [
+        "../posts/d6s3.jpg"
+      ],
+      "caption": "That's the trouble with the world. We all despise ourselves. 🪞\n\nChaplin's Calvero says this in Limelight (1952). When people feel small, they often make others feel small too. Kindness starts with how you treat yourself.\n\nWhat would you say to yourself with more kindness?\n\n#charliechaplin #limelight #selfhelp #selfkindness #chaplincoded",
+      "alt": [
+        "Black-and-white film still of Charlie Chaplin as the Tramp in \"The Kid\" (1921), sitting on a doorstep with Jackie Coogan as the Kid, deadpan face turned sideways. Overlaid text reads: \"That's the trouble with the world. We all despise ourselves.\""
+      ],
+      "targets": [
+        {
+          "account": "main",
+          "at": "2027-01-01T12:30"
+        }
+      ]
+    },
+    {
+      "id": "d6s4",
+      "format": "image",
+      "media": [
+        "../posts/d6s4.jpg"
+      ],
+      "caption": "Send the text. Give the compliment. Life is short and weird. 📱\n\nA new Tramp line from Chaplincoded, written in Charlie's spirit. People remember how you made them feel, not how busy you were. Kindness does not need a perfect moment.\n\nWho could use a message from you today?\n\n#selfhelp #kindness #relationships #betterlife #chaplincoded",
+      "alt": [
+        "Black-and-white film still of Charlie Chaplin as the Tramp in \"The Circus\" (1928), in a light jacket, holding a towel to his face beside Merna Kennedy outside a circus tent. Overlaid text reads: \"Send the text. Give the compliment. Life is short and weird.\""
+      ],
+      "targets": [
+        {
+          "account": "main",
+          "at": "2027-01-01T16:00"
+        }
+      ]
+    },
+    {
+      "id": "d6s5",
+      "format": "image",
+      "media": [
+        "../posts/d6s5.jpg"
+      ],
+      "caption": "You can love your work and still go home on time. 🚪\n\nA new Tramp line from Chaplincoded, written in Charlie's spirit. Ambition is good. So is dinner, sleep and people who miss you. Your job will survive without you for one evening.\n\nWhat time will you stop working today?\n\n#worklifebalance #boundaries #betterlife #selfimprovement #chaplincoded",
+      "alt": [
+        "Black-and-white film still of Charlie Chaplin as the Tramp in \"The Kid\" (1921), peeking around a street corner with Jackie Coogan as the Kid and a police officer behind them. Overlaid text reads: \"You can love your work and still go home on time.\""
+      ],
+      "targets": [
+        {
+          "account": "main",
+          "at": "2027-01-01T19:00"
+        }
+      ]
+    },
+    {
+      "id": "d6s6",
+      "format": "image",
+      "media": [
+        "../posts/d6s6.jpg"
+      ],
+      "caption": "You are allowed to rest before you are finished. 😴\n\nA new Tramp line from Chaplincoded, written in Charlie's spirit. Rest is not a reward for finishing everything. It is how you get strong enough to continue.\n\nHow will you rest this week without feeling guilty?\n\n#selfhelp #rest #burnout #betterlife #chaplincoded",
+      "alt": [
+        "Black-and-white film still of Charlie Chaplin as the Tramp in \"The Gold Rush\" (1925), sitting beside Mack Swain's character in a miner's cabin, with a rifle across his lap. Overlaid text reads: \"You are allowed to rest before you are finished.\""
+      ],
+      "targets": [
+        {
+          "account": "main",
+          "at": "2027-01-01T21:30"
+        }
+      ]
+    },
+    {
+      "id": "d7s1",
+      "format": "image",
+      "media": [
+        "../posts/d7s1.jpg"
+      ],
+      "caption": "Your future self is watching. Give them a reason to say thanks. 🕰️\n\nA new Tramp line from Chaplincoded, written in Charlie's spirit. Future you is built by what you do in the next hour. Make it a small win.\n\nWhat is one thing today that future you will thank you for?\n\n#motivation #selfimprovement #futureyou #discipline #chaplincoded",
+      "alt": [
+        "Black-and-white film still of Charlie Chaplin as the Tramp in \"Shoulder Arms\" (1918), in a soldier's uniform and helmet, with a rifle over his shoulder, standing in front of sandbags and looking at the camera. Overlaid text reads: \"Your future self is watching. Give them a reason to say thanks.\""
+      ],
+      "targets": [
+        {
+          "account": "main",
+          "at": "2027-01-02T07:00"
+        }
+      ]
+    },
+    {
+      "id": "d7s2",
+      "format": "image",
+      "media": [
+        "../posts/d7s2.jpg"
+      ],
+      "caption": "Read ten pages. Walk ten minutes. Sleep on time. Better your life. 📖\n\nA new Tramp line from Chaplincoded, written in Charlie's spirit. No app, no guru, no big plan. Just three small habits that cost almost nothing.\n\nWhich of the three do you need most this week?\n\n#selfimprovement #betterlife #habits #selfgrowth #chaplincoded",
+      "alt": [
+        "Black-and-white film still of Charlie Chaplin as the Tramp in \"The Circus\" (1928), in a dark jacket and bowler hat, sitting alone on a crate and tying his shoe. Overlaid text reads: \"Read ten pages. Walk ten minutes. Sleep on time. Better your life.\""
+      ],
+      "targets": [
+        {
+          "account": "main",
+          "at": "2027-01-02T10:00"
+        }
+      ]
+    },
+    {
+      "id": "d7s3",
+      "format": "image",
+      "media": [
+        "../posts/d7s3.jpg"
+      ],
+      "caption": "Breathe first. Reply later. 🌬️\n\nA new Tramp line from Chaplincoded, written in Charlie's spirit. Most regrets are sent within ten seconds. Give your calm a head start.\n\nWhat message should you wait before answering?\n\n#selfhelp #calm #mindset #selfcontrol #chaplincoded",
+      "alt": [
+        "Black-and-white film still of Charlie Chaplin as the Tramp in \"The Circus\" (1928), in a bowler hat and jacket, standing beside Merna Kennedy inside a circus tent. Overlaid text reads: \"Breathe first. Reply later.\""
+      ],
+      "targets": [
+        {
+          "account": "main",
+          "at": "2027-01-02T12:30"
+        }
+      ]
+    },
+    {
+      "id": "d7s4",
+      "format": "image",
+      "media": [
+        "../posts/d7s4.jpg"
+      ],
+      "caption": "Do not write excuses for people who forgot you. 🚪\n\nA new Tramp line from Chaplincoded, written in Charlie's spirit. Effort does not need to be loud. It just needs to be real. Save your energy for the people who show up.\n\nWhere are you making excuses for someone?\n\n#selfhelp #selfrespect #relationships #boundaries #chaplincoded",
+      "alt": [
+        "Black-and-white film still of Charlie Chaplin as the Tramp in \"The Kid\" (1921), in a bowler hat, walking down a street with Jackie Coogan as the Kid. Overlaid text reads: \"Do not write excuses for people who forgot you.\""
+      ],
+      "targets": [
+        {
+          "account": "main",
+          "at": "2027-01-02T16:00"
+        }
+      ]
+    },
+    {
+      "id": "d7s5",
+      "format": "image",
+      "media": [
+        "../posts/d7s5.jpg"
+      ],
+      "caption": "I don't want to create a revolution. I just want to create a few more films. 🎥\n\nCharlie Chaplin said this in 1952, in a reply to reporters about his US visa. He answered with the work, not the noise. Quiet consistency beats loud promises.\n\nWhat work would you keep doing even if nobody clapped?\n\n#charliechaplin #focus #betterlife #selfimprovement #chaplincoded",
+      "alt": [
+        "Black-and-white film still of Charlie Chaplin as the Tramp in \"The Immigrant\" (1917), in a bowler hat, standing in a crowd of immigrants on a ship's deck. Overlaid text reads: \"I don't want to create a revolution. I just want to create a few more films.\""
+      ],
+      "targets": [
+        {
+          "account": "main",
+          "at": "2027-01-02T19:00"
+        }
+      ]
+    },
+    {
+      "id": "d7s6",
+      "format": "image",
+      "media": [
+        "../posts/d7s6.jpg"
+      ],
+      "caption": "Look up, Hannah. The soul of man has been given wings, and at last he is beginning to fly! ✨\n\nThe last lines of The Great Dictator (1940), written by Charlie Chaplin. Even after war and fear, he ends with a picture of people rising.\n\nWhat gives you hope for tomorrow?\n\n#charliechaplin #thegreatdictator #hope #nightthoughts #chaplincoded",
+      "alt": [
+        "Black-and-white film still of Charlie Chaplin as the Tramp in \"The Circus\" (1928), alone on a high wire in a circus tent, holding a balancing pole and looking down. Overlaid text reads: \"Look up, Hannah. The soul of man has been given wings, and at last he is beginning to fly!\""
+      ],
+      "targets": [
+        {
+          "account": "main",
+          "at": "2027-01-02T21:30"
+        }
+      ]
+    }
+  ]
+}
